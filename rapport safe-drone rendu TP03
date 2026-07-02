@@ -1,0 +1,44 @@
+Rapport de développement:
+
+Dans notre code, nous avons ajouté des commentaires pour que vous retrouviez facilement les fonctions correspondantes aux issues. La nomenclature est la suivante :
+
+//issue "numéro de l'issue selon le label que nous avons établi sur Gitlab" #"les différents numéros des issues et tasks numérotées selon Gitlab (pas dans l'ordre)".
+
+Vous pouvez donc chercher l'issue correspondante en tapant dans la barre de recherche des issues : Label is issue "numéro". Vous pouvez également trouver la task ou l'issue correspondante dans la liste des issues/tasks grâce au #.
+
+Nous avons choisi de consigner dans le log toutes les erreurs détectées lors d'une seule boucle while pour un meilleur diagnostic en cas de plusieurs erreurs simultanées.
+
+Les boucles de sécurité (safety loops) sont uniquement accessibles en mode RUNNING. Celles-ci n'ont pas d'influence sur le moteur ; elles permettent simplement de changer le mode à DEGRADED ou STO, qui eux, ont un impact sur le moteur. En mode RUNNING, seule la target_rpm influe sur le moteur.
+
+
+
+Nos fonctions qui gèrent les seuils de température, CheckTemp"seuil", vérifient les températures dans un ordre croissant pour adapter au fur et à mesure les modes à enclencher et enregistrent tous ces changements pour pouvoir suivre la rapidité d'évolution de la température.
+
+Notre mode DEGRADED fixe le target_rpm à 4000 si elles dépassent cette valeur. Nous avons mis la fonction qui vérifie les déviations en dehors de la boucle: if(RUNNING_mode) pour empêcher tout problème si actual_rpm ne suit pas target_rpm fidèlement.
+
+Pour plus de sécurité et de facilité dans le code, au vu des autres mesures, nous stockons la température dans temp_50ms toutes les 50ms (inférieur au 100ms maximum).
+
+
+Le check des valeurs est fait lorsque le moteur est en mode RUNNING :
+- Dans la boucle while, quand Check50ms passe à true, une valeur moyenne des actual_rpm est calculée sur les dernières 50ms.
+- Dans la boucle while, quand Check50ms passe à true, on relève une valeur target_rpm toutes les 50ms.
+- Dans la boucle while, à chaque passage, soit toutes les microsecondes, on relève la valeur du hall sensor h1.
+- Dans la boucle while, on fait une moyenne du torque sur les 10 dernières microsecondes.
+- Dans la boucle while, la température est relevée toutes les 50ms.
+
+Malheureusement, certaines fonctions ne fonctionnent pas et ont été mises en commentaire, notamment celles qui répondaient aux issues labellisées 3, 4, 6 et 15.
+
+issue 3: Dans la fonction measure_motortorque, qui répond à notre issue (label)3 ou #18, nous avons décidé de monter la tolérance à 50% au lieu de 5% et nous comparons la valeur actuelle du torque à une moyenne sur les 10 derniers cycles (10 dernières microsecondes) et la mesure doit etre dépassée pendant 10ms mais malgré ces changements nous avons désactivé la fonction car elle s'enclenchait directement et activé le STO_mode.
+
+issue 4: Nous avons changé le déclenchement de déviation entre les calculated_rpm (calculé chaque tour du moteur) et actual_rpm (calculé tous les 50ms = rpm_50ms) lors d'une différence de 20% mais il tends a se déclancher trop rapidement donc nous l'avons désactivé.
+
+issue 6: La fonction de fonctionne pas et n'a pas pu être corrigée par manque de temps.
+
+Pour le cppcheck Misra, il s'agit du fichier report.xml dans le repository. Il faut descendre à la section qui concerne la partie student code. Les autres erreurs ne sont pas de notre ressort vu que nous n'avons modifié que ce fichier. Les erreurs sont parfois commentées par bloc quand elles concernent un même type d'erreur de style.
+
+
+Conclusion:
+
+Les améliorations apportées visent à rendre le code plus robuste et à mieux gérer les situations d'erreur, tout en enregistrant des logs détaillés pour faciliter le diagnostic. 
+Les modifications des seuils de température et des tolérances de couple ont été faites pour répondre aux besoins spécifiques de notre simulation et assurer un fonctionnement sûr du moteur tout en faisant des compromis pour laisser le moteur tourner. 
+Les vérifications périodiques des valeurs garantissent une surveillance constante et une réaction rapide aux conditions anormales.

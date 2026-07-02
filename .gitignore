@@ -1,0 +1,7 @@
+.vscode
+logs/
+build/
+config/student_identifier.json
+python/venv*
+python/plots/
+*FORREFERENCEONLY*

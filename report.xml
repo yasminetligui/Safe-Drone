@@ -1,0 +1,1315 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results version="2">
+    <cppcheck version="2.7"/>
+    <errors>
+        <error id="misra-c2012-8.1" severity="style" msg="Types shall be explicitly specified" verbose="Types shall be explicitly specified" file0="main.c.dump">
+            <location file="main.c" line="14" column="0"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="main.c.dump">
+            <location file="main.c" line="16" column="9"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="main.c.dump">
+            <location file="main.c" line="24" column="9"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="main.c.dump">
+            <location file="main.c" line="24" column="6"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="main.c.dump">
+            <location file="main.c" line="25" column="9"/>
+        </error>
+        <error id="misra-c2012-21.6" severity="style" msg="The Standard Library input/output functions shall not be used" verbose="The Standard Library input/output functions shall not be used" file0="main.c.dump">
+            <location file="main.c" line="12" column="0"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 135 configurations. Use --force to check all configurations." verbose="The checking of the file will be interrupted because there are too many #ifdef configurations. Checking of all #ifdef configurations can be forced by --force command line option or from GUI preferences. However that may increase the checking time." cwe="398">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="0" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="686" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="686" column="0"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="732" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="754" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="757" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="733" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="403" column="13"/>
+        </error>
+        <error id="misra-c2012-20.10" severity="style" msg="The # and ## preprocessor operators should not be used" verbose="The # and ## preprocessor operators should not be used" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="416" column="0"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="683" column="12"/>
+        </error>
+        <error id="misra-c2012-10.2" severity="style" msg="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" verbose="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="686" column="3"/>
+        </error>
+        <error id="misra-c2012-10.2" severity="style" msg="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" verbose="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" file0="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="688" column="8"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 133 configurations. Use --force to check all configurations." verbose="The checking of the file will be interrupted because there are too many #ifdef configurations. Checking of all #ifdef configurations can be forced by --force command line option or from GUI preferences. However that may increase the checking time." cwe="398">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="0" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="671" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="673" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_FULL_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_FULL_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="675" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="671" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="673" column="0"/>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="union member &apos;Anonymous0::alignment&apos; is never used." verbose="union member &apos;Anonymous0::alignment&apos; is never used." cwe="563" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="9" column="68"/>
+            <symbol>Anonymous0::alignment</symbol>
+        </error>
+        <error id="unusedStructMember" severity="style" msg="union member &apos;Anonymous0::ptr&apos; is never used." verbose="union member &apos;Anonymous0::ptr&apos; is never used." cwe="563" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="9" column="92"/>
+            <symbol>Anonymous0::ptr</symbol>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="603" column="51"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="783" column="59"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="788" column="58"/>
+        </error>
+        <error id="misra-c2012-9.2" severity="style" msg="The initializer for an aggregate or union shall be enclosed in braces" verbose="The initializer for an aggregate or union shall be enclosed in braces" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="9" column="99"/>
+        </error>
+        <error id="misra-c2012-9.3" severity="style" msg="Arrays shall not be partially initialized" verbose="Arrays shall not be partially initialized" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="9" column="99"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="600" column="144"/>
+        </error>
+        <error id="misra-c2012-19.2" severity="style" msg="The union keyword should not be used" verbose="The union keyword should not be used" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="9" column="22"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="671" column="0"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="674" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="659" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="660" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="700" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="708" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="726" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="733" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="751" column="0"/>
+        </error>
+        <error id="misra-c2012-20.7" severity="style" msg="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" verbose="Expressions resulting from the expansion of macro parameters shall be enclosed in parentheses" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="756" column="0"/>
+        </error>
+        <error id="misra-c2012-20.10" severity="style" msg="The # and ## preprocessor operators should not be used" verbose="The # and ## preprocessor operators should not be used" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="700" column="0"/>
+        </error>
+        <error id="misra-c2012-20.10" severity="style" msg="The # and ## preprocessor operators should not be used" verbose="The # and ## preprocessor operators should not be used" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="708" column="0"/>
+        </error>
+        <error id="misra-c2012-20.10" severity="style" msg="The # and ## preprocessor operators should not be used" verbose="The # and ## preprocessor operators should not be used" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="726" column="0"/>
+        </error>
+        <error id="misra-c2012-20.10" severity="style" msg="The # and ## preprocessor operators should not be used" verbose="The # and ## preprocessor operators should not be used" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="733" column="0"/>
+        </error>
+        <error id="misra-c2012-21.1" severity="style" msg="#define and #undef shall not be used on a reserved identifier or reserved macro name" verbose="#define and #undef shall not be used on a reserved identifier or reserved macro name" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="633" column="0"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="777" column="1"/>
+        </error>
+        <error id="misra-c2012-20.12" severity="style" msg="A macro parameter used as an operand to the # or ## operators, which is itself subject to further macro replacement, shall only be used as an operand to these operators" verbose="A macro parameter used as an operand to the # or ## operators, which is itself subject to further macro replacement, shall only be used as an operand to these operators" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="726" column="0"/>
+        </error>
+        <error id="misra-c2012-20.12" severity="style" msg="A macro parameter used as an operand to the # or ## operators, which is itself subject to further macro replacement, shall only be used as an operand to these operators" verbose="A macro parameter used as an operand to the # or ## operators, which is itself subject to further macro replacement, shall only be used as an operand to these operators" file0="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c.dump">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="733" column="0"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/src/bldc_controller_simulator.c.dump">
+            <location file="safe-drone/src/bldc_controller_simulator.c" line="44" column="56"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/bldc_controller_simulator.c.dump">
+            <location file="safe-drone/src/bldc_controller_simulator.c" line="44" column="27"/>
+        </error>
+        <error id="unknownMacro" severity="error" msg="There is an unknown macro here somewhere. Configuration is required. If G_DEFINE_TYPE is a macro then please configure it." verbose="There is an unknown macro here somewhere. Configuration is required. If G_DEFINE_TYPE is a macro then please configure it." file0="safe-drone/src/bldc_controller_simulator_window.c">
+            <location file="safe-drone/src/bldc_controller_simulator_window.c" line="18" column="1"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 135 configurations. Use --force to check all configurations." verbose="The checking of the file will be interrupted because there are too many #ifdef configurations. Checking of all #ifdef configurations can be forced by --force command line option or from GUI preferences. However that may increase the checking time." cwe="398">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="0" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="686" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;SDCC;__SDCC_VERSION_MAJOR;__SDCC_VERSION_MAJOR&apos; since the value of &apos;__SDCC_VERSION_MAJOR&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="686" column="0"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="732" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="754" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="733" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="757" column="13"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="403" column="13"/>
+        </error>
+        <error id="misra-c2012-20.10" severity="style" msg="The # and ## preprocessor operators should not be used" verbose="The # and ## preprocessor operators should not be used" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="416" column="0"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="683" column="12"/>
+        </error>
+        <error id="misra-c2012-10.2" severity="style" msg="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" verbose="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="686" column="3"/>
+        </error>
+        <error id="misra-c2012-10.2" severity="style" msg="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" verbose="Expressions of essentially character type shall not be used inappropriately in addition and subtraction operations" file0="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c.dump">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdC/CMakeCCompilerId.c" line="688" column="8"/>
+        </error>
+        <error id="toomanyconfigs" severity="information" msg="Too many #ifdef configurations - cppcheck only checks 12 of 133 configurations. Use --force to check all configurations." verbose="The checking of the file will be interrupted because there are too many #ifdef configurations. Checking of all #ifdef configurations can be forced by --force command line option or from GUI preferences. However that may increase the checking time." cwe="398">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="0" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="671" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_BUILD;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="673" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_FULL_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_FULL_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="675" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="671" column="0"/>
+        </error>
+        <error id="ConfigurationNotChecked" severity="information" msg="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly." verbose="Skipping configuration &apos;_MSC_FULL_VER;_MSC_VER&apos; since the value of &apos;_MSC_VER&apos; is unknown. Use -D if you want to check it. You can use -U to skip it explicitly.">
+            <location file="safe-drone/src/build/CMakeFiles/3.22.1/CompilerIdCXX/CMakeCXXCompilerId.cpp" line="673" column="0"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="16" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="103" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="126" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="144" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="167" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="174" column="6"/>
+        </error>
+        <error id="misra-c2012-15.7" severity="style" msg="All if \342\200\246 else if constructs shall be terminated with an else statement" verbose="All if \342\200\246 else if constructs shall be terminated with an else statement" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="30" column="3"/>
+        </error>
+        <error id="misra-c2012-15.7" severity="style" msg="All if \342\200\246 else if constructs shall be terminated with an else statement" verbose="All if \342\200\246 else if constructs shall be terminated with an else statement" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="100" column="3"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_START_SIM&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_START_SIM&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="23" column="24"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_STOP_SIM&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_STOP_SIM&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="27" column="29"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_START_SIM&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_START_SIM&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="33" column="24"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="50" column="16"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_STOP_SIM&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;MODE_STOP_SIM&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="66" column="29"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="77" column="16"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;FALSE&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;FALSE&apos; is unknown" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="90" column="23"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="20" column="9"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="52" column="13"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="56" column="13"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="79" column="13"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="83" column="13"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/callbacks.c.dump">
+            <location file="safe-drone/src/callbacks.c" line="123" column="9"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/fault_injector.c.dump">
+            <location file="safe-drone/src/fault_injector.c" line="21" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/fault_injector.c.dump">
+            <location file="safe-drone/src/fault_injector.c" line="32" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/fault_injector.c.dump">
+            <location file="safe-drone/src/fault_injector.c" line="41" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/fault_injector.c.dump">
+            <location file="safe-drone/src/fault_injector.c" line="51" column="6"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/fault_injector.c.dump">
+            <location file="safe-drone/src/fault_injector.c" line="34" column="5"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/fault_injector.c.dump">
+            <location file="safe-drone/src/fault_injector.c" line="44" column="5"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/hall_sensors.c.dump">
+            <location file="safe-drone/src/hall_sensors.c" line="16" column="6"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/hall_sensors.c.dump">
+            <location file="safe-drone/src/hall_sensors.c" line="20" column="19"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/hall_sensors.c.dump">
+            <location file="safe-drone/src/hall_sensors.c" line="27" column="24"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/hall_sensors.c.dump">
+            <location file="safe-drone/src/hall_sensors.c" line="34" column="24"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/hall_sensors.c.dump">
+            <location file="safe-drone/src/hall_sensors.c" line="41" column="24"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/hall_sensors.c.dump">
+            <location file="safe-drone/src/hall_sensors.c" line="48" column="24"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/inverter.c.dump">
+            <location file="safe-drone/src/inverter.c" line="24" column="5"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/inverter.c.dump">
+            <location file="safe-drone/src/inverter.c" line="45" column="5"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/inverter.c.dump">
+            <location file="safe-drone/src/inverter.c" line="35" column="49"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/inverter.c.dump">
+            <location file="safe-drone/src/inverter.c" line="32" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/inverter.c.dump">
+            <location file="safe-drone/src/inverter.c" line="57" column="9"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="19" column="14"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="61" column="15"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="19" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="61" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="73" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="90" column="6"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="77" column="16"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="73" column="49"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_SIM_STEPS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_SIM_STEPS&apos; is unknown" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="33" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_CREATE_FILE_WITH_TIMESTAMP&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_CREATE_FILE_WITH_TIMESTAMP&apos; is unknown" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="35" column="13"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_STUDENT_IO&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_STUDENT_IO&apos; is unknown" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="46" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_CREATE_FILE_WITH_TIMESTAMP&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_CREATE_FILE_WITH_TIMESTAMP&apos; is unknown" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="48" column="13"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_SIM_STEPS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_SIM_STEPS&apos; is unknown" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="63" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_STUDENT_IO&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_STUDENT_IO&apos; is unknown" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="67" column="9"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="27" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="31" column="14"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="44" column="14"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="56" column="14"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="65" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="69" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="81" column="20"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="84" column="16"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="92" column="12"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="25" column="15"/>
+        </error>
+        <error id="misra-c2012-21.21" severity="style" msg="misra violation 2121 with no text in the supplied rule-texts-file" verbose="misra violation 2121 with no text in the supplied rule-texts-file" file0="safe-drone/src/log.c.dump">
+            <location file="safe-drone/src/log.c" line="25" column="9"/>
+        </error>
+        <error id="misra-c2012-3.1" severity="style" msg="The character sequences /* and // shall not be used within a comment" verbose="The character sequences /* and // shall not be used within a comment" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="20" column="35"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="17" column="8"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="47" column="8"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="57" column="5"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="20" column="30"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="31" column="19"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="41" column="19"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="24" column="19"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="29" column="24"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="31" column="24"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="34" column="24"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="31" column="43"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="41" column="38"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="50" column="21"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="51" column="21"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="62" column="35"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="63" column="39"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="64" column="39"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/motor.c.dump">
+            <location file="safe-drone/src/motor.c" line="65" column="39"/>
+        </error>
+        <error id="misra-c2012-3.1" severity="style" msg="The character sequences /* and // shall not be used within a comment" verbose="The character sequences /* and // shall not be used within a comment" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="58" column="9"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="22" column="9"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="25" column="21"/>
+        </error>
+        <error id="misra-c2012-14.1" severity="style" msg="A loop counter shall not have essentially floating type" verbose="A loop counter shall not have essentially floating type" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="45" column="5"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="42" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="55" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="63" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="69" column="13"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="40" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="53" column="23"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="61" column="23"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="67" column="23"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_STUDENT_IO&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_STUDENT_IO&apos; is unknown" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="72" column="13"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/old_main.c.dump">
+            <location file="safe-drone/src/old_main.c" line="80" column="11"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="18" column="5"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="23" column="29"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="24" column="28"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="30" column="22"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="46" column="28"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="33" column="9"/>
+        </error>
+        <error id="misra-c2012-15.7" severity="style" msg="All if \342\200\246 else if constructs shall be terminated with an else statement" verbose="All if \342\200\246 else if constructs shall be terminated with an else statement" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="56" column="5"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;PID_EPSILON&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;PID_EPSILON&apos; is unknown" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="39" column="22"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;PID_MAX&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;PID_MAX&apos; is unknown" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="49" column="18"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;PID_MIN&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;PID_MIN&apos; is unknown" file0="safe-drone/src/pid.c.dump">
+            <location file="safe-drone/src/pid.c" line="53" column="23"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="29" column="5"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="110" column="76"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="70" column="52"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="83" column="52"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="110" column="76"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="64" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="77" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="90" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="103" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="48" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="49" column="18"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="50" column="18"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="51" column="18"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="52" column="18"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="53" column="24"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="45" column="39"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="29" column="39"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="37" column="23"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="62" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="75" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="88" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/rungeKutta.c.dump">
+            <location file="safe-drone/src/rungeKutta.c" line="101" column="19"/>
+        </error>
+        <error id="misra-c2012-2.2" severity="style" msg="There shall be no dead code" verbose="There shall be no dead code" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="39" column="37"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="23" column="5"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="112" column="6"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="114" column="32"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="76" column="63"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="119" column="63"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="45" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="52" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="59" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_NUMBER_STEPS, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_NUMBER_STEPS, please review configuration" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="28" column="34"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Unknown constant RK_ODE_SYSTEM_SIZE, please review configuration" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="28" column="55"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="50" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="57" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_SIM_STEPS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;LOG_SIM_STEPS&apos; is unknown" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="89" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SIM_ACCEPTABLE_DELTA_ANGLE&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SIM_ACCEPTABLE_DELTA_ANGLE&apos; is unknown" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="97" column="23"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/simulation.c.dump">
+            <location file="safe-drone/src/simulation.c" line="99" column="15"/>
+        </error>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//students_code
+
+
+
+
+
+
+        <error id="uselessAssignmentArg" severity="style" msg="Assignment of function parameter has no effect outside the function." verbose="Assignment of function parameter has no effect outside the function." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="509" column="9"/>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;current_mode&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;current_mode&apos; is reassigned a value before the old one has been used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="274" column="22" info="current_mode is overwritten"/>
+            <location file="safe-drone/src/students_code.c" line="265" column="29" info="current_mode is assigned"/>
+            <symbol>current_mode</symbol>
+        </error>
+        <error id="redundantAssignment" severity="style" msg="Variable &apos;win-&gt;controller_io.sto_active_low&apos; is reassigned a value before the old one has been used." verbose="Variable &apos;win-&gt;controller_io.sto_active_low&apos; is reassigned a value before the old one has been used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="572" column="39" info="win-&gt;controller_io.sto_active_low is overwritten"/>
+            <location file="safe-drone/src/students_code.c" line="569" column="39" info="win-&gt;controller_io.sto_active_low is assigned"/>
+            <symbol>win-&gt;controller_io.sto_active_low</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;target_50ms&apos; can be reduced." verbose="The scope of the variable &apos;target_50ms&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="72" column="12"/>
+            <symbol>target_50ms</symbol>
+        </error>
+La variable target_50ms ne doit pas etre ré-initialisée à chaque boucle while car elle reste la meme pendant les 50 prochaine ms
+
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;temp_50ms&apos; can be reduced." verbose="The scope of the variable &apos;temp_50ms&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="75" column="12"/>
+            <symbol>temp_50ms</symbol>
+        </error>
+La variable temp_50ms ne doit pas etre ré-initialisée à chaque boucle while car elle reste la meme pendant les 50 prochaine ms
+
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;HALL1&apos; can be reduced." verbose="The scope of the variable &apos;HALL1&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="77" column="10"/>
+            <symbol>HALL1</symbol>
+        </error>
+La variable HALL1 ne doit pas etre ré-initialisée à chaque boucle while car elle doit etre enregistrée bien qu'elle soit recalculée chaque boucle while --> faux positif
+
+      
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;time_ms&apos; can be reduced." verbose="The scope of the variable &apos;time_ms&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="78" column="9"/>
+            <symbol>time_ms</symbol>
+        </error>
+faux positif
+
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;torque_average&apos; can be reduced." verbose="The scope of the variable &apos;torque_average&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="79" column="9"/>
+            <symbol>torque_average</symbol>
+        </error>
+faux positif
+
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;old_rpm&apos; can be reduced." verbose="The scope of the variable &apos;old_rpm&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="83" column="9"/>
+            <symbol>old_rpm</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;time_since_begin_change&apos; is assigned a value that is never used." verbose="Variable &apos;time_since_begin_change&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="54" column="35"/>
+            <symbol>time_since_begin_change</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;torque_timer&apos; is assigned a value that is never used." verbose="Variable &apos;torque_timer&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="67" column="21"/>
+            <symbol>torque_timer</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;target_50ms&apos; is assigned a value that is never used." verbose="Variable &apos;target_50ms&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="72" column="23"/>
+            <symbol>target_50ms</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;rpm_cumul&apos; is assigned a value that is never used." verbose="Variable &apos;rpm_cumul&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="73" column="21"/>
+            <symbol>rpm_cumul</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;temp_50ms&apos; is assigned a value that is never used." verbose="Variable &apos;temp_50ms&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="75" column="21"/>
+            <symbol>temp_50ms</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;time_ms&apos; is assigned a value that is never used." verbose="Variable &apos;time_ms&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="78" column="16"/>
+            <symbol>time_ms</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;torque_average&apos; is assigned a value that is never used." verbose="Variable &apos;torque_average&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="79" column="23"/>
+            <symbol>torque_average</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;old_rpm&apos; is assigned a value that is never used." verbose="Variable &apos;old_rpm&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="83" column="16"/>
+            <symbol>old_rpm</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;loop_counter&apos; is assigned a value that is never used." verbose="Variable &apos;loop_counter&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="88" column="22"/>
+            <symbol>loop_counter</symbol>
+        </error>
+faux positif et variable non utilisée
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;time_since_begin_change&apos; is assigned a value that is never used." verbose="Variable &apos;time_since_begin_change&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="126" column="33"/>
+            <symbol>time_since_begin_change</symbol>
+        </error>
+faux positif et variable non utilisée
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;time_since_begin_change&apos; is assigned a value that is never used." verbose="Variable &apos;time_since_begin_change&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="154" column="36"/>
+            <symbol>time_since_begin_change</symbol>
+        </error>
+faux positif et variable non utilisée
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;old_rpm&apos; is assigned a value that is never used." verbose="Variable &apos;old_rpm&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="170" column="20"/>
+            <symbol>old_rpm</symbol>
+        </error>
+faux positif et variable non utilisée
+        <error id="unreadVariable" severity="style" msg="Variable &apos;HALL1&apos; is assigned a value that is never used." verbose="Variable &apos;HALL1&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="178" column="15"/>
+            <symbol>HALL1</symbol>
+        </error>
+faux positif variable relevé pour simulé sont enregistrement
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;rpm_cumul&apos; is assigned a value that is never used." verbose="Variable &apos;rpm_cumul&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="193" column="26"/>
+            <symbol>rpm_cumul</symbol>
+        </error>
+faux positif variable utilisé pour calculer rpm
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;temp_50ms&apos; is assigned a value that is never used." verbose="Variable &apos;temp_50ms&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="196" column="27"/>
+            <symbol>temp_50ms</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;target_50ms&apos; is assigned a value that is never used." verbose="Variable &apos;target_50ms&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="199" column="29"/>
+            <symbol>target_50ms</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;torque_average&apos; is assigned a value that is never used." verbose="Variable &apos;torque_average&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="207" column="31"/>
+            <symbol>torque_average</symbol>
+        </error>
+faux positif
+
+        <error id="unreadVariable" severity="style" msg="Variable &apos;old_rpm&apos; is assigned a value that is never used." verbose="Variable &apos;old_rpm&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/src/students_code.c">
+            <location file="safe-drone/src/students_code.c" line="509" column="17"/>
+            <symbol>old_rpm</symbol>
+        </error>
+faux positif pas utilisé car fct ne marche pas
+
+        <error id="misra-c2012-3.1" severity="style" msg="The character sequences /* and // shall not be used within a comment" verbose="The character sequences /* and // shall not be used within a comment" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="120" column="9"/>
+        </error>
+        <error id="misra-c2012-3.1" severity="style" msg="The character sequences /* and // shall not be used within a comment" verbose="The character sequences /* and // shall not be used within a comment" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="215" column="13"/>
+        </error>
+        <error id="misra-c2012-7.4" severity="style" msg="A string literal shall not be assigned to an object unless the object\342\200\231s type is \342\200\234pointer to const-qualified char\342\200\235" verbose="A string literal shall not be assigned to an object unless the object\342\200\231s type is \342\200\234pointer to const-qualified char\342\200\235" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="316" column="12"/>
+        </error>
+        <error id="misra-c2012-7.4" severity="style" msg="A string literal shall not be assigned to an object unless the object\342\200\231s type is \342\200\234pointer to const-qualified char\342\200\235" verbose="A string literal shall not be assigned to an object unless the object\342\200\231s type is \342\200\234pointer to const-qualified char\342\200\235" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="333" column="12"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="590" column="17"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="18" column="7"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="302" column="7"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="319" column="7"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="337" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="347" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="360" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="374" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="402" column="8"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="416" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="424" column="5"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="451" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="465" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="478" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="491" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="505" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="516" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="533" column="5"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="553" column="5"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="578" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="590" column="6"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="29" column="21"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="54" column="35"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="70" column="26"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="71" column="20"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="72" column="23"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="73" column="21"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="74" column="24"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="75" column="21"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="133" column="27"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="134" column="21"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="154" column="36"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="191" column="26"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="193" column="26"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="409" column="24"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="191" column="37"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="207" column="45"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="467" column="14"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="480" column="14"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="493" column="13"/>
+        </error>
+        <error id="misra-c2012-10.7" severity="style" msg="If a composite expression is used as one operand of an operator in which the usual arithmetic conversions are performed then the other operand shall not have wider essential type" verbose="If a composite expression is used as one operand of an operator in which the usual arithmetic conversions are performed then the other operand shall not have wider essential type" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="409" column="28"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="168" column="41"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="339" column="25"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="351" column="30"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="418" column="19"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="508" column="23"/>
+        </error>
+        <error id="misra-c2012-14.1" severity="style" msg="A loop counter shall not have essentially floating type" verbose="A loop counter shall not have essentially floating type" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="98" column="5"/>
+        </error>
+        <error id="misra-c2012-15.4" severity="style" msg="There should be no more than one break or goto statement used to terminate any iteration statement" verbose="There should be no more than one break or goto statement used to terminate any iteration statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="99" column="5"/>
+        </error>
+
+Les fonction bool on plusieurs return selon les conditions    
+{
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="307" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="309" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="311" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="314" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="324" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="326" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="328" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="331" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="341" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="354" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="369" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="420" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="421" column="11"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="431" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="436" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="441" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="445" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="459" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="473" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="486" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="499" column="13"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="510" column="9"/>
+        </error>
+        <error id="misra-c2012-15.5" severity="style" msg="A function should have a single point of exit at the end" verbose="A function should have a single point of exit at the end" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="525" column="13"/>
+        </error>
+}
+
+Positif laissé car pour un else executant juste une action les crochets paraissent trop lourd comme ecriture
+{
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="371" column="7"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="421" column="6"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="461" column="7"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="475" column="7"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="488" column="7"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="501" column="7"/>
+        </error>
+        <error id="misra-c2012-15.6" severity="style" msg="The body of an iteration-statement or a selection-statement shall be a compound-statement" verbose="The body of an iteration-statement or a selection-statement shall be a compound-statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="527" column="6"/>
+        </error>
+}
+
+        <error id="misra-c2012-15.7" severity="style" msg="All if \342\200\246 else if constructs shall be terminated with an else statement" verbose="All if \342\200\246 else if constructs shall be terminated with an else statement" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="411" column="5"/>
+        </error>
+positif corrigé en mettant un if avec condition en plus au lieu de else if
+
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="93" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="102" column="23"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="108" column="23"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="115" column="23"/>
+        </error>
+
+Faux positif sur les printf
+{
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="47" column="11"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="128" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="184" column="19"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="201" column="19"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="350" column="11"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="353" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="379" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="412" column="11"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="444" column="15"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="447" column="11"/>
+        </error>
+        <error id="misra-c2012-17.7" severity="style" msg="The value returned by a function having non-void return type shall be used" verbose="The value returned by a function having non-void return type shall be used" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="524" column="19"/>
+        </error>
+}
+
+        <error id="misra-c2012-17.8" severity="style" msg="A function parameter should not be modified" verbose="A function parameter should not be modified" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="409" column="24"/>
+        </error>
+faux positif il s'agit de la valeur a retourner
+
+        <error id="misra-c2012-17.8" severity="style" msg="A function parameter should not be modified" verbose="A function parameter should not be modified" file0="safe-drone/src/students_code.c.dump">
+            <location file="safe-drone/src/students_code.c" line="509" column="17"/>
+        </error>
+positif mais la fonction ne fonctionne pas et n'est donc pas appelée
+
+
+//end students_code
+
+
+
+
+
+
+
+
+
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="16" column="8"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="35" column="8"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="22" column="35"/>
+        </error>
+        <error id="misra-c2012-10.3" severity="style" msg="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" verbose="The value of an expression shall not be assigned to an object with a narrower essential type or of a di\357\254\200erent essential type category" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="24" column="19"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="20" column="19"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="24" column="31"/>
+        </error>
+        <error id="misra-c2012-10.4" severity="style" msg="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" verbose="Both operands of an operator in which the usual arithmetic conversions are performed shall have the same essential type category" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="27" column="15"/>
+        </error>
+        <error id="misra-c2012-10.6" severity="style" msg="The value of a composite expression shall not be assigned to an object with wider essential type" verbose="The value of a composite expression shall not be assigned to an object with wider essential type" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="22" column="35"/>
+        </error>
+        <error id="misra-c2012-12.1" severity="style" msg="The precedence of operators within expressions should be made explicit" verbose="The precedence of operators within expressions should be made explicit" file0="safe-drone/src/utils.c.dump">
+            <location file="safe-drone/src/utils.c" line="24" column="31"/>
+        </error>
+        <error id="misra-c2012-2.7" severity="style" msg="There should be no unused parameters in functions" verbose="There should be no unused parameters in functions" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="14" column="1"/>
+        </error>
+        <error id="misra-c2012-8.2" severity="style" msg="Function types shall be in prototype form with named parameters" verbose="Function types shall be in prototype form with named parameters" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="14" column="6"/>
+        </error>
+        <error id="misra-c2012-8.4" severity="style" msg="A compatible declaration shall be visible when an object or function with external linkage is defined" verbose="A compatible declaration shall be visible when an object or function with external linkage is defined" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="14" column="1"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="7" column="0"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="8" column="0"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="9" column="0"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="10" column="0"/>
+        </error>
+        <error id="misra-c2012-20.1" severity="style" msg="#include directives should only be preceded by preprocessor directives or comments" verbose="#include directives should only be preceded by preprocessor directives or comments" file0="safe-drone/tests/src/test_exemple.c.dump">
+            <location file="safe-drone/tests/src/test_exemple.c" line="11" column="0"/>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sim_time&apos; can be reduced." verbose="The scope of the variable &apos;sim_time&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="46" column="12"/>
+            <symbol>sim_time</symbol>
+        </error>
+        <error id="variableScope" severity="style" msg="The scope of the variable &apos;sim_duration&apos; can be reduced." verbose="The scope of the variable &apos;sim_duration&apos; can be reduced. Warning: Be careful when fixing this message, especially when there are inner loops. Here is an example where cppcheck will write that the scope for &apos;i&apos; can be reduced:\012void f(int x)\012{\012    int i = 0;\012    if (x) {\012        // it&apos;s safe to move &apos;int i = 0;&apos; here\012        for (int n = 0; n &lt; 10; ++n) {\012            // it is possible but not safe to move &apos;int i = 0;&apos; here\012            do_something(&amp;i);\012        }\012    }\012}\012When you see this message it is always safe to reduce the variable scope 1 level." cwe="398" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="47" column="12"/>
+            <symbol>sim_duration</symbol>
+        </error>
+        <error id="uninitvar" severity="error" msg="Uninitialized variable: sim_duration" verbose="Uninitialized variable: sim_duration" cwe="457" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="54" column="20"/>
+            <symbol>sim_duration</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sim_time&apos; is assigned a value that is never used." verbose="Variable &apos;sim_time&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="46" column="21"/>
+            <symbol>sim_time</symbol>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;sim_time&apos; is assigned a value that is never used." verbose="Variable &apos;sim_time&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="54" column="18"/>
+            <symbol>sim_time</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: controller_io" verbose="Unused variable: controller_io" cwe="563" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="40" column="19"/>
+            <symbol>controller_io</symbol>
+        </error>
+        <error id="unusedVariable" severity="style" msg="Unused variable: enable" verbose="Unused variable: enable" cwe="563" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="45" column="10"/>
+            <symbol>enable</symbol>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp.dump">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="52" column="19"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;status&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;status&apos; is unknown" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp.dump">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="71" column="9"/>
+        </error>
+        <error id="misra-config" severity="error" msg="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" verbose="Because of missing configuration, misra checking is incomplete. There can be false negatives! Variable &apos;SUCCESS&apos; is unknown" file0="safe-drone/tests/src/test_integration_simulationStructs.cpp.dump">
+            <location file="safe-drone/tests/src/test_integration_simulationStructs.cpp" line="71" column="19"/>
+        </error>
+        <error id="unreadVariable" severity="style" msg="Variable &apos;AddGlobalTestEnvironment&apos; is assigned a value that is never used." verbose="Variable &apos;AddGlobalTestEnvironment&apos; is assigned a value that is never used." cwe="563" file0="safe-drone/tests/src/test_main.cpp">
+            <location file="safe-drone/tests/src/test_main.cpp" line="26" column="42"/>
+            <symbol>AddGlobalTestEnvironment</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;Checkrpmdecrease&apos; is never used." verbose="The function &apos;Checkrpmdecrease&apos; is never used." cwe="561">
+            <location file="safe-drone/src/students_code.c" line="505" column="0"/>
+            <symbol>Checkrpmdecrease</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;bldc_controller_simulator_class_init&apos; is never used." verbose="The function &apos;bldc_controller_simulator_class_init&apos; is never used." cwe="561">
+            <location file="safe-drone/src/bldc_controller_simulator.c" line="39" column="0"/>
+            <symbol>bldc_controller_simulator_class_init</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;bldc_controller_simulator_get_resource&apos; is never used." verbose="The function &apos;bldc_controller_simulator_get_resource&apos; is never used." cwe="561">
+            <location file="safe-drone/build/gtk_ui_builder/bldc_controller_simulator.gresource.c" line="604" column="0"/>
+            <symbol>bldc_controller_simulator_get_resource</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;bldc_controller_simulator_init&apos; is never used." verbose="The function &apos;bldc_controller_simulator_init&apos; is never used." cwe="561">
+            <location file="safe-drone/src/bldc_controller_simulator.c" line="25" column="0"/>
+            <symbol>bldc_controller_simulator_init</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;calculate_rpm_deviation&apos; is never used." verbose="The function &apos;calculate_rpm_deviation&apos; is never used." cwe="561">
+            <location file="safe-drone/src/students_code.c" line="347" column="0"/>
+            <symbol>calculate_rpm_deviation</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;measure_motortorque&apos; is never used." verbose="The function &apos;measure_motortorque&apos; is never used." cwe="561">
+            <location file="safe-drone/src/students_code.c" line="516" column="0"/>
+            <symbol>measure_motortorque</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;on_sim_duration_changed&apos; is never used." verbose="The function &apos;on_sim_duration_changed&apos; is never used." cwe="561">
+            <location file="safe-drone/src/callbacks.c" line="144" column="0"/>
+            <symbol>on_sim_duration_changed</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;on_sim_duration_enter&apos; is never used." verbose="The function &apos;on_sim_duration_enter&apos; is never used." cwe="561">
+            <location file="safe-drone/src/callbacks.c" line="167" column="0"/>
+            <symbol>on_sim_duration_enter</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;on_start_button_clicked&apos; is never used." verbose="The function &apos;on_start_button_clicked&apos; is never used." cwe="561">
+            <location file="safe-drone/src/callbacks.c" line="16" column="0"/>
+            <symbol>on_start_button_clicked</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;on_target_scale_changed&apos; is never used." verbose="The function &apos;on_target_scale_changed&apos; is never used." cwe="561">
+            <location file="safe-drone/src/callbacks.c" line="126" column="0"/>
+            <symbol>on_target_scale_changed</symbol>
+        </error>
+        <error id="unusedFunction" severity="style" msg="The function &apos;reduce_revolutions_to_mechanical_angle&apos; is never used." verbose="The function &apos;reduce_revolutions_to_mechanical_angle&apos; is never used." cwe="561">
+            <location file="safe-drone/src/utils.c" line="35" column="0"/>
+            <symbol>reduce_revolutions_to_mechanical_angle</symbol>
+        </error>
+        <error id="missingInclude" severity="information" msg="Cppcheck cannot find all the include files (use --check-config for details)" verbose="Cppcheck cannot find all the include files. Cppcheck can check the code without the include files found. But the results will probably be more accurate if all the include files are found. Please check your project&apos;s include directories and add all of them as include directories for Cppcheck. To see what files Cppcheck cannot find use --check-config."/>
+    </errors>
+</results>
